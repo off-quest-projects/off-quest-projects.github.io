@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — First Era</title>
+  <style>
+    :root {
+      --bg: #f6f1e7; --card: #fbf8f1; --text: #222631; --muted: #5a6070;
+      --border: #dfd6c5; --accent: #244670;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141e; --card: #171e2c; --text: #e9edf5; --muted: #9aa5b8;
+        --border: #273145; --accent: #7aa7e0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    .back { display: inline-block; margin-bottom: 20px; text-decoration: none; color: var(--accent); font-weight: 600; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { margin: 26px 0 8px; font-size: 1.15rem; }
+    p, li { color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./">&larr; Back to Off-Quest Projects</a>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        App: <strong>First Era - Baby Milestone Tech Tree</strong> &middot;
+        Developer: <strong>Off-Quest Projects</strong> &middot;
+        Effective Date: December 2026
+      </div>
+
+      <p>
+        First Era is designed to be private by default. This Privacy Policy explains what information
+        the app handles, how optional Cloud Sync works, and how you can control or delete your data.
+      </p>
+
+      <h2>1. Local-Only Mode (Default)</h2>
+      <p>
+        You can use First Era completely offline without creating an account. In Local-Only mode,
+        all child profiles, milestone progress, dates, keepsake notes, and keepsake photos remain
+        exclusively on your device. If you choose to export an offline backup file (<code>.json</code>),
+        that file is saved wherever you choose on your device.
+      </p>
+
+      <h2>2. Optional Cloud Sync &amp; End-to-End Encryption</h2>
+      <p>
+        If you opt into Cloud Sync or join a Family Vault, First Era uses Google Firebase services
+        (Firebase Authentication, Cloud Firestore, and Cloud Storage) to sync your data across devices:
+      </p>
+      <ul>
+        <li><strong>Account identifiers:</strong> Your sign-in email address and unique Firebase user ID are used strictly for authentication, Family Vault membership, and access control.</li>
+        <li><strong>End-to-end encrypted content:</strong> Child names, dates of birth, milestone unlocks, keepsake notes, and keepsake photos are encrypted on your device using your vault passphrase or Backup Recovery Key before upload. Off-Quest Projects cannot decrypt, read, or recover this encrypted content.</li>
+        <li><strong>Family Vault metadata:</strong> Basic structural metadata (such as vault IDs, member roles like Owner, Co-Parent, or Viewer, and invite records) is stored to enforce role permissions and device revocation.</li>
+      </ul>
+
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>Camera (optional, just-in-time):</strong> Requested only when you tap <em>Scan QR Code</em> to join a Family Vault. Camera input is processed locally on your device to read the invite code and is never recorded, stored, or transmitted. You can alternatively upload a QR image or paste an invite code without granting camera access.</li>
+        <li><strong>Photos / Media Picker (optional):</strong> Accessed only when you explicitly choose a photo to attach to a milestone keepsake or upload a QR invite image.</li>
+      </ul>
+
+      <h2>4. Data Sharing &amp; Third Parties</h2>
+      <p>
+        We do <strong>not</strong> sell your personal data, display third-party advertisements, or use
+        cross-app ad tracking SDKs. Cloud Sync data is processed solely by Google Firebase to provide
+        authentication and encrypted storage infrastructure.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        First Era is a parenting keepsake and milestone tracker intended for use by parents and adult
+        caregivers, not by children directly. Any baby or toddler information you enter is entered by
+        you and remains either strictly local on your device or end-to-end encrypted inside your
+        private Family Vault.
+      </p>
+
+      <h2>6. Non-Medical Disclaimer</h2>
+      <p>
+        Milestone timeframes and developmental notes in First Era are for general informational and
+        keepsake purposes only and do not constitute medical advice, diagnosis, or treatment. Always
+        consult a qualified healthcare professional if you have questions about your child's development.
+      </p>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>
+        Local data stays on your device until you reset it or uninstall the app. Cloud Sync accounts
+        and encrypted vault data are retained until you delete them. See our
+        <a href="./delete-account.html">Account &amp; Data Deletion page</a> for step-by-step instructions.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact Off-Quest Projects at
+        <a href="mailto:offquestprojects@gmail.com">offquestprojects@gmail.com</a>.
+      </p>
+    </article>
+
+    <footer>&copy; 2026 Off-Quest Projects</footer>
+  </main>
+</body>
+</html>
